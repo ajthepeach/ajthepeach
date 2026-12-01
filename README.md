@@ -12,3 +12,5 @@
 or in other words:
 
 ᕼᗴᒪᒪO 𝙼𝚎 𝐀𝐣 𝙼𝚎 𝘧𝘳𝘶𝘪𝘵
+
+[it looks better on mobile! idk how 2 code.. sob emoji]
